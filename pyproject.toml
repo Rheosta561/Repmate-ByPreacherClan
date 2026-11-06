@@ -1,0 +1,19 @@
+[project]
+name = "repmate-matcher"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.34,<1.0",
+    "pydantic-settings>=2.7,<3.0",
+    "pinecone>=10.1,<11.0",
+    "aio-pika>=9.5,<10.0",
+    "google-cloud-tasks>=2.18,<3.0",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.9,<1.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
